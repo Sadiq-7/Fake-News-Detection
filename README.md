@@ -1,3 +1,8 @@
+# Fake News Detection
+
+🚀 **Live Website:** [Click here to access NewsCheck – Fake News Detection](https://fake-news-detection-amc85c7kndmuxvbla9sg6w.streamlit.app/)
+
+
 # NewsSieve
 ### Fake News Detection Using Machine Learning and Natural Language Processing
 
